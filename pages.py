@@ -150,6 +150,121 @@ GUIDES = [
 <h2>Our made-without-nuts flavors</h2>
 <p>Two of our three biscotti have no nuts or nut extracts in the recipe: <a href="/biscotti/vanilla-orange-dark-chocolate/">Vanilla Orange &amp; Dark Chocolate</a> and <a href="/biscotti/classic-vanilla/">Classic Vanilla</a>. """ + ALLERGEN_NOTE + """</p>""",
     },
+    {
+        "slug": "individually-wrapped-biscotti", "h1": "Individually Wrapped Biscotti: Why It Matters",
+        "title": "Individually Wrapped Biscotti: Why It Matters",
+        "desc": "Individually wrapped biscotti stay crisp longer and travel well. Here is why single-wrapped biscotti suit offices, coffee bars, gifts and lunch boxes.",
+        "answer": "Individually wrapped biscotti are sealed one piece to a wrapper. Each piece stays crisp until it is opened, which makes them a good fit for offices, coffee bars, hotel rooms, gift baskets and anywhere a box will not be finished in one sitting.",
+        "body": """<h2>Why wrap biscotti one at a time?</h2>
+<p>Biscotti are crisp because they are dry. Once a box or bag is open, the cookies start taking on moisture from the air and slowly soften. A single-serve wrapper means only the piece you are eating has been opened. See <a href="/guides/how-long-does-biscotti-last/">how long biscotti last</a> for more on storage.</p>
+<h2>Where individually wrapped biscotti make sense</h2>
+<ul><li><strong>Offices and break rooms:</strong> one clean piece per person, next to the coffee machine.</li>
+<li><strong>Coffee bars and cafés:</strong> easy to hand over with a drink, with no tongs or jars.</li>
+<li><strong>Hotels and rentals:</strong> a welcome treat that keeps on the counter.</li>
+<li><strong>Gifts and gift baskets:</strong> pieces stay intact and fresh in transit. See our <a href="/guides/biscotti-gift-ideas/">biscotti gift ideas</a>.</li>
+<li><strong>Travel and lunch boxes:</strong> a wrapped biscotti survives a bag far better than a soft cookie.</li></ul>
+<h2>What to look for on the box</h2>
+<ol><li><strong>Pieces per box</strong>, so you can compare price per biscotti.</li>
+<li><strong>The allergen statement.</strong> It should appear on the outer box, and ideally on each wrapper too, since wrapped pieces get separated from the box.</li>
+<li><strong>A best-by date.</strong></li></ol>
+<h2>How Doctor Biscotti is packed</h2>
+<p>Every Doctor Biscotti is individually wrapped, 8 to a box, in <a href="/biscotti/">three flavors</a>. We plan to launch in spring 2027.</p>""",
+    },
+    {
+        "slug": "biscotti-and-coffee", "h1": "Biscotti and Coffee: What Goes With What",
+        "title": "Biscotti and Coffee: The Best Pairings by Flavor",
+        "desc": "Biscotti and coffee are a classic pair. Here is which biscotti flavors go with espresso, drip coffee, cappuccino and lattes, plus tea and hot chocolate.",
+        "answer": "Biscotti go with almost any coffee because they are dry, crisp and not too sweet. As a rule, match strong coffee with nutty or chocolate biscotti and milky coffee with plainer flavors such as vanilla.",
+        "body": """<h2>Why biscotti and coffee work together</h2>
+<p>A biscotti is <a href="/guides/what-is-biscotti/">baked twice</a>, so it is dry enough to soak up coffee without falling apart. The coffee softens the cookie and the cookie takes the edge off the coffee.</p>
+<h2>Pairings by drink</h2>
+<table class="facts"><thead><tr><th scope="col">Drink</th><th scope="col">Biscotti that suit it</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">Espresso</th><td>Almond, dark chocolate</td><td>Bold flavors stand up to a strong, short coffee</td></tr>
+<tr><th scope="row">Drip or pour-over coffee</th><td>Almond, citrus, vanilla</td><td>A big cup gives plenty of room to dunk</td></tr>
+<tr><th scope="row">Cappuccino or latte</th><td>Vanilla, chocolate-dipped</td><td>Milk is mild, so a simple or chocolate cookie works</td></tr>
+<tr><th scope="row">Tea</th><td>Vanilla, orange or lemon</td><td>Citrus and vanilla suit black tea</td></tr>
+<tr><th scope="row">Hot chocolate</th><td>Vanilla, orange</td><td>Plain cookie, rich drink</td></tr>
+</tbody></table>
+<h2>How to dunk without losing the end</h2>
+<p>Dip about a third of the biscotti for two or three seconds, then eat that part straight away. More detail is in <a href="/guides/how-to-eat-biscotti/">how to eat biscotti</a>.</p>
+<h2>Our three with coffee</h2>
+<p><a href="/biscotti/almond-dark-chocolate/">Almond &amp; Dark Chocolate</a> is the one for espresso and black coffee. <a href="/biscotti/vanilla-orange-dark-chocolate/">Vanilla Orange &amp; Dark Chocolate</a> suits a latte or tea. <a href="/biscotti/classic-vanilla/">Classic Vanilla</a> is the plain dunker for any cup.</p>""",
+    },
+    {
+        "slug": "biscotti-gift-ideas", "h1": "Biscotti Gift Ideas",
+        "title": "Biscotti Gift Ideas: Boxes, Baskets and Pairings",
+        "desc": "Biscotti make an easy gift because they travel well and keep. Here are biscotti gift ideas for coffee lovers, hosts, clients, teachers and the holidays.",
+        "answer": "Biscotti make a good gift because they are sturdy, keep well and pair with coffee or tea. A box of biscotti with a bag of coffee or a mug is the simplest version, and it works for hosts, teachers, clients and holiday gifts.",
+        "body": """<h2>Why biscotti work as a gift</h2>
+<ul><li><strong>They travel well.</strong> Biscotti are hard and dry, so they survive shipping better than soft cookies.</li>
+<li><strong>They keep.</strong> Nobody has to eat them the day they arrive. See <a href="/guides/how-long-does-biscotti-last/">how long biscotti last</a>.</li>
+<li><strong>They suit most people.</strong> Not too sweet, and good with coffee, tea or hot chocolate.</li></ul>
+<h2>Easy biscotti gift ideas</h2>
+<ul><li><strong>For a coffee lover:</strong> a box of biscotti and a bag of good coffee beans.</li>
+<li><strong>For a host:</strong> biscotti and a bottle of dessert wine. In Tuscany the traditional partner is vin santo.</li>
+<li><strong>For a teacher or neighbor:</strong> a box of biscotti and a mug.</li>
+<li><strong>For clients and staff:</strong> <a href="/guides/individually-wrapped-biscotti/">individually wrapped biscotti</a>, which can be shared around an office.</li>
+<li><strong>For the holidays:</strong> a mix of flavors, such as almond, chocolate and vanilla.</li></ul>
+<h2>Check before you give</h2>
+<p>Ask about nut allergies first. Many biscotti contain almonds, and <a href="/guides/biscotti-without-nuts/">biscotti made without nuts</a> are often baked alongside ones that do.</p>
+<h2>Doctor Biscotti as a gift</h2>
+<p>Our <a href="/biscotti/">three flavors</a> come 8 to a box, each piece wrapped on its own. We plan to launch in spring 2027. Join the Doctor’s List below and we will email you when boxes are ready.</p>""",
+    },
+    {
+        "slug": "how-to-pronounce-biscotti", "h1": "How to Pronounce Biscotti",
+        "title": "How to Pronounce Biscotti (and Biscotto)",
+        "desc": "In American English, biscotti is pronounced bih-SKAH-tee. In Italian it is closer to bee-SKOHT-tee. Here is how to say biscotti, biscotto and cantucci.",
+        "answer": "In American English, biscotti is pronounced “bih-SKAH-tee.” In Italian it is closer to “bee-SKOHT-tee,” with a longer double T. Both are understood.",
+        "body": """<h2>Saying it in English and Italian</h2>
+<table class="facts"><thead><tr><th scope="col">Word</th><th scope="col">How to say it</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><th scope="row">Biscotti (American English)</th><td>bih-SKAH-tee</td><td>One or more twice-baked cookies</td></tr>
+<tr><th scope="row">Biscotti (Italian)</th><td>bee-SKOHT-tee</td><td>Cookies, plural</td></tr>
+<tr><th scope="row">Biscotto (Italian)</th><td>bee-SKOHT-toh</td><td>One cookie</td></tr>
+<tr><th scope="row">Cantucci (Italian)</th><td>kahn-TOO-chee</td><td>The Tuscan almond cookie</td></tr>
+</tbody></table>
+<h2>Is “biscottis” a word?</h2>
+<p>In Italian, <em>biscotti</em> is already plural, so there is no “biscottis.” In American English people say “a biscotti” and “two biscotti,” and both are fine in everyday use.</p>
+<h2>Where the word comes from</h2>
+<p>It comes from the Latin <em>biscoctus</em>, “twice cooked.” Read more in <a href="/guides/what-is-biscotti/">what is biscotti</a> and <a href="/guides/biscotti-vs-cantucci/">biscotti vs. cantucci</a>.</p>""",
+    },
+    {
+        "slug": "why-are-biscotti-so-hard", "h1": "Why Are Biscotti So Hard?",
+        "title": "Why Are Biscotti So Hard? The Second Bake Explained",
+        "desc": "Biscotti are hard on purpose. The second bake dries them out so they can be dunked and keep for weeks. Here is why, and how to soften one if you need to.",
+        "answer": "Biscotti are hard because they are baked twice. The second bake dries the slices almost completely, which makes them crunchy, sturdy enough to dunk and slow to go stale.",
+        "body": """<h2>The second bake</h2>
+<p>Biscotti dough is first baked as a log. The log is sliced and the slices are baked again at a lower heat until they are dry. That is <a href="/guides/what-is-biscotti/">what makes a cookie a biscotti</a>.</p>
+<h2>Why some biscotti are harder than others</h2>
+<ul><li><strong>Fat.</strong> Traditional Tuscan recipes use no butter or oil, so they are the hardest. Many American recipes add a little fat for a more tender crunch.</li>
+<li><strong>Thickness.</strong> Thicker slices take more effort to bite.</li>
+<li><strong>Time in the oven.</strong> A longer second bake gives a drier, harder cookie.</li></ul>
+<h2>Hard is the point</h2>
+<p>A soft cookie falls apart in coffee. A biscotti holds together, soaks up the drink and softens just enough. The dryness is also why biscotti <a href="/guides/how-long-does-biscotti-last/">keep for so long</a>.</p>
+<h2>How to soften a biscotti</h2>
+<ol><li><strong>Dunk it.</strong> Two or three seconds in coffee, tea or milk. See <a href="/guides/how-to-eat-biscotti/">how to eat biscotti</a>.</li>
+<li><strong>Let it sit with the drink.</strong> Rest the biscotti across the top of a hot cup for a minute and the steam softens it slightly.</li>
+<li><strong>Break it up.</strong> Crumble it over ice cream or yogurt.</li></ol>""",
+    },
+    {
+        "slug": "chocolate-dipped-biscotti", "h1": "Chocolate-Dipped Biscotti: A Guide",
+        "title": "Chocolate-Dipped Biscotti: How They’re Made and Stored",
+        "desc": "Chocolate-dipped biscotti have one side coated in chocolate after the second bake. Here is how they are made, which chocolate is used and how to store them.",
+        "answer": "Chocolate-dipped biscotti are twice-baked cookies with one side or one end coated in chocolate after baking. The chocolate adds richness without making the cookie soft, as long as the biscotti are kept cool and dry.",
+        "body": """<h2>How biscotti are dipped</h2>
+<p>The cookies are baked twice and cooled completely. Then the flat base, or one end, is dipped in melted chocolate and left to set. Dipping the base keeps your fingers clean and leaves the top of the cookie crisp.</p>
+<h2>Dark, milk or white chocolate?</h2>
+<ul><li><strong>Dark chocolate</strong> is the most common. It is less sweet and goes well with almond, orange and coffee.</li>
+<li><strong>Milk chocolate</strong> is sweeter and softer.</li>
+<li><strong>White chocolate</strong> is usually paired with cranberry, lemon or pistachio.</li></ul>
+<h2>Why tempering matters</h2>
+<p>Good dipped biscotti use tempered chocolate, which is chocolate melted and cooled in a controlled way. Tempered chocolate sets firm with a clean snap and does not melt the moment you pick it up.</p>
+<h2>How to store chocolate-dipped biscotti</h2>
+<p>Keep them somewhere cool and dry, away from sunlight. Warmth can cause pale streaks on the chocolate, known as bloom. Bloom changes the look and texture but the cookie is still safe to eat. General storage advice is in <a href="/guides/how-long-does-biscotti-last/">how long biscotti last</a>.</p>
+<h2>Allergens to check</h2>
+<p>Chocolate often contains milk and soy, including many dark chocolates, and it can carry traces of nuts. Read the label if that matters to you.</p>
+<h2>Our chocolate-dipped flavors</h2>
+<p>Two Doctor Biscotti flavors have a dark chocolate-dipped base: <a href="/biscotti/almond-dark-chocolate/">Almond &amp; Dark Chocolate</a> and <a href="/biscotti/vanilla-orange-dark-chocolate/">Vanilla Orange &amp; Dark Chocolate</a>. <a href="/biscotti/classic-vanilla/">Classic Vanilla</a> has no chocolate.</p>""",
+    },
 ]
 
 FAQS = [
@@ -222,7 +337,7 @@ PAGES = {
     "biscotti": {
         "title": "Our Biscotti: Three Twice-Baked Flavors | Doctor Biscotti",
         "desc": "Almond & Dark Chocolate, Vanilla Orange & Dark Chocolate and Classic Vanilla. Three twice-baked biscotti, individually wrapped, launching spring 2027.",
-        "body": """<article><h1>Our Biscotti</h1>
+        "body": """<article><h1>Our Biscotti: Three Twice-Baked Flavors</h1>
 <p class="lede">Three twice-baked biscotti, each piece individually wrapped and packed 8 to a box. Two are dipped in dark chocolate, and two are made without nuts.</p>
 <div class="flavors">{{CARDS}}</div>
 <h2>Which biscotti is which</h2>
@@ -254,7 +369,7 @@ PAGES = {
     },
     "guides": {
         "title": "Biscotti Guides: What It Is, How to Eat and Store It",
-        "desc": "Plain-English biscotti guides: what biscotti are, biscotti vs. cantucci, how to eat them, how long they last and what to know about biscotti without nuts.",
+        "desc": "Plain-English biscotti guides: what biscotti are, how to eat and store them, coffee pairings, gift ideas, chocolate-dipped and nut-free biscotti.",
     },
     "privacy": {
         "title": "Privacy Policy | Doctor Biscotti",

@@ -1,6 +1,6 @@
 # doctorbiscotti.com
 
-Static waitlist site for Doctor Biscotti. 14 indexable pages plus a sign-up handler.
+Static waitlist site for Doctor Biscotti. 20 indexable pages plus a sign-up handler.
 
 ## Layout
 - `public_html/`  the finished site. Upload this folder's contents to the domain's web root.
