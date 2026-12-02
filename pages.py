@@ -290,8 +290,8 @@ FAQS = [
      "<p>We plan to ship within the United States at launch. If you are elsewhere, join the list anyway so we know where the interest is.</p>",
      "We plan to ship within the United States at launch."),
     ("Why is it called Doctor Biscotti?",
-     "<p>The company is named for the founder’s father, a physician. You can read more in <a href=\"/our-story/\">our story</a>. The name is a tribute. Doctor Biscotti is a cookie, not a medical product, and we make no health claims about it.</p>",
-     "The company is named for the founder's father, a physician. The name is a tribute. Doctor Biscotti is a cookie, not a medical product, and makes no health claims."),
+     "<p>The company is named for the founder’s father, a physician who loved biscotti. The coffee shop where he bought them called him Doctor Biscotti for fun. You can read more in <a href=\"/our-story/\">our story</a>. The name is a tribute. Doctor Biscotti is a cookie, not a medical product, and we make no health claims about it.</p>",
+     "The company is named for the founder's father, a physician who loved biscotti. The coffee shop where he bought them called him Doctor Biscotti for fun. The name is a tribute. Doctor Biscotti is a cookie, not a medical product, and makes no health claims."),
     ("Where is Doctor Biscotti based?",
      "<p>Vail, Colorado.</p>", "Vail, Colorado."),
     ("Do you sell wholesale or do corporate gifts?",
@@ -325,7 +325,7 @@ PAGES = {
 </section>
 <section class="story-teaser" aria-labelledby="story-h">
 <h2 id="story-h">Named for my dad</h2>
-<p>My father, Dr. Phil McKinley, was a physician and captain of the Penn crew. Doctor Biscotti is my tribute to him.</p>
+<p>My father, Dr. Phil McKinley, was a physician and captain of the Penn crew. He loved biscotti, and his coffee shop called him Doctor Biscotti for fun.</p>
 <p><a href="/our-story/">Read our story</a></p>
 </section>
 <section aria-labelledby="guides-h">
@@ -353,8 +353,8 @@ PAGES = {
         "desc": "Doctor Biscotti is a small biscotti company from Vail, Colorado, named for the founder’s father, Dr. Phil McKinley, a physician and Penn crew captain.",
         "body": """<article><h1>Our Story</h1>
 <p class="lede">Doctor Biscotti is named for my dad.</p>
-<p>My father, Dr. Phil McKinley, was a physician. Before that he rowed at the University of Pennsylvania, where he was captain of the crew in 1968. To a lot of people he was simply “the doctor.”</p>
-<p>I wanted to build something with his name on it that people would enjoy every day. A good biscotti with a cup of coffee is a small, reliable pleasure, and that felt right.</p>
+<p>My father, Dr. Phil McKinley, was a physician. Before that he rowed at the University of Pennsylvania, where he was captain of the crew in 1968. To a lot of people he was simply “the doctor.” He loved biscotti, and the coffee shop where he went to buy his biscotti always called him Doctor Biscotti for fun!</p>
+<p>I wanted to build something with his name on it that people would enjoy every day. A good biscotti with a cup of coffee is a pleasure in life. We hope you will enjoy them too!</p>
 <h2>What we’re making</h2>
 <p>Three <a href="/biscotti/">twice-baked biscotti</a>, made in small batches with organic flour, cane sugar and eggs. Each piece is individually wrapped so it stays crisp. Two of the three are made without nuts.</p>
 <h2>About the name</h2>
