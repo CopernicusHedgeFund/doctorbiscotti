@@ -129,7 +129,7 @@ PITCH = {
     "what-is-biscotti": "Doctor Biscotti is biscotti made the proper way: baked twice until it is crisp all the way through.",
     "biscotti-vs-cantucci": "Doctor Biscotti takes the best of both: the crunch of Tuscan cantucci with a slightly more tender, American-style bite.",
     "how-to-eat-biscotti": "Doctor Biscotti is made for dunking. It soaks up coffee and holds together in the cup.",
-    "how-long-does-biscotti-last": "Doctor Biscotti is made to last about 3 to 5 months unopened, far longer than homemade.",
+    "how-long-does-biscotti-last": "Doctor Biscotti is made to stay fresh for months, far longer than homemade.",
     "biscotti-without-nuts": "Two of our three flavors are made without nuts, so there is a Doctor Biscotti for people who skip them.",
     "individually-wrapped-biscotti": "Every Doctor Biscotti is sealed in its own wrapper, so the last one in the box is as crisp as the first.",
     "biscotti-and-coffee": "Doctor Biscotti was named in a coffee shop, and all three flavors are made to go with a cup.",
@@ -145,7 +145,7 @@ WHY = """<section class="story-teaser" aria-labelledby="why-db">
 <ul>
 <li><strong>Twice-baked and crisp:</strong> made to dunk without falling apart.</li>
 <li><strong>Individually wrapped:</strong> 8 to a box, each piece sealed on its own.</li>
-<li><strong>Stays fresh for months:</strong> made to last about 3 to 5 months unopened.</li>
+<li><strong>Made to stay fresh for months:</strong> baked extra dry and sealed, with a best-by date on every box.</li>
 <li><strong>Simple ingredients:</strong> organic flour, cane sugar and eggs, real vanilla and olive oil. No artificial flavors.</li>
 <li><strong>Three flavors:</strong> <a href="/biscotti/almond-dark-chocolate/">Almond &amp; Dark Chocolate</a>, <a href="/biscotti/vanilla-orange-dark-chocolate/">Vanilla Orange &amp; Dark Chocolate</a> and <a href="/biscotti/classic-vanilla/">Classic Vanilla</a>. Two are made without nuts.</li>
 <li><strong>A real story:</strong> <a href="/our-story/">named for my dad</a>, the original Doctor Biscotti.</li>
