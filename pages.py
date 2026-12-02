@@ -361,7 +361,7 @@ PAGES = {
 <h2>What we’re making</h2>
 <p>Three <a href="/biscotti/">twice-baked biscotti</a>, made in small batches with organic flour, cane sugar and eggs. Each piece is individually wrapped so it stays crisp. Two of the three are made without nuts.</p>
 <h2>About the name</h2>
-<p>The apothecary look and the “Rx” numbers on our boxes are a nod to him and nothing more. Doctor Biscotti is a cookie. It is not a medical product and we make no health claims about it, except that it is delicious!</p>
+<p>The apothecary look and the “Rx” numbers on our boxes are a nod to him and nothing more. Doctor Biscotti is a cookie. It is not a medical product and we make no health claims about it, except that it is delicious and may improve your day!</p>
 <h2>Where we are</h2>
 <p>We are based in Vail, Colorado, and plan to launch in spring 2027.</p>
 <p class="sig">Ward McKinley, founder</p></article>""",
