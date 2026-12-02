@@ -115,7 +115,7 @@ GUIDES = [
         "slug": "how-long-does-biscotti-last", "h1": "How Long Does Biscotti Last?",
         "title": "How Long Does Biscotti Last? Storage and Shelf Life",
         "desc": "Homemade biscotti keep about 2 weeks in an airtight container and around 3 months frozen. Here is how to store them and tell when they are past it.",
-        "answer": "Homemade biscotti usually stay fresh for about 2 weeks in an airtight container at room temperature, and around 3 months in the freezer. Packaged biscotti last longer: go by the best-by date on the box.",
+        "answer": "Homemade biscotti usually stay fresh for about 2 weeks in an airtight container at room temperature, and around 3 months in the freezer. Packaged biscotti last longer: go by the best-by date on the box. Doctor Biscotti is made to last much longer, about 3 to 5 months unopened, because each piece is baked extra dry and sealed in its own wrapper.",
         "body": """<h2>Why biscotti keep so well</h2>
 <p>The second bake dries the cookie out. With very little moisture left, biscotti go stale slowly and are far less prone to mold than soft cookies. See <a href="/guides/what-is-biscotti/">what biscotti are</a> for how the two bakes work.</p>
 <h2>How to store biscotti</h2>
@@ -130,7 +130,9 @@ GUIDES = [
 <h2>Can you re-crisp soft biscotti?</h2>
 <p>Yes. Lay them on a baking sheet and warm them in a 300°F oven for 5 to 10 minutes, then let them cool fully.</p>
 <h2>Individually wrapped biscotti</h2>
-<p>Wrapping each piece keeps air and moisture out until the moment it is opened, which is why we wrap every Doctor Biscotti on its own. Each box will carry a best-by date.</p>""",
+<p>Wrapping each piece keeps air and moisture out until the moment it is opened, which is why we wrap every Doctor Biscotti on its own.</p>
+<h2>How long does Doctor Biscotti last?</h2>
+<p>Doctor Biscotti is made to last much longer than homemade: about 3 to 5 months unopened. We bake each piece extra dry, then seal it in its own wrapper to keep air and moisture out. Every box will carry a best-by date, so go by that. Once a wrapper is open, eat that piece within a day or two for the best crunch.</p>""",
     },
     {
         "slug": "biscotti-without-nuts", "h1": "Biscotti Without Nuts: A Guide",
