@@ -326,7 +326,7 @@ PAGES = {
 </div>
 </section>
 <section class="story-teaser" aria-labelledby="story-h">
-<h2 id="story-h">Named for my dad</h2>
+{{FACE}}<h2 id="story-h">Named for my dad</h2>
 <p>My father, Dr. Phil McKinley, was a physician and captain of the Penn crew. He loved biscotti, and his coffee shop called him Doctor Biscotti for fun.</p>
 <p><a href="/our-story/">Read our story</a></p>
 </section>
@@ -354,6 +354,7 @@ PAGES = {
         "title": "Our Story: Why It’s Called Doctor Biscotti",
         "desc": "Doctor Biscotti is a small biscotti company from Vail, Colorado, named for the founder’s father, Dr. Phil McKinley, a physician and Penn crew captain.",
         "body": """<article><h1>Our Story</h1>
+<figure class="story-fig">{{FACE}}<figcaption>Dr. Phil McKinley, the original Doctor Biscotti</figcaption></figure>
 <p class="lede">Doctor Biscotti is named for my dad.</p>
 <p>My father, Dr. Phil McKinley, was a physician. Before that he rowed at the University of Pennsylvania, where he was captain of the crew in 1968. To a lot of people he was simply “the doctor.” He loved biscotti, and the coffee shop where he went to buy his biscotti always called him Doctor Biscotti for fun!</p>
 <p>I wanted to build something with his name on it that people would enjoy every day. A good biscotti with a cup of coffee is a pleasure in life. We hope you will enjoy them too!</p>

@@ -85,3 +85,13 @@ article.center .lede{margin-left:auto;margin-right:auto}
 
 article .story-teaser{margin:40px 0 8px}
 article .story-teaser li{margin-bottom:6px}
+.brand{display:inline-flex;align-items:flex-end;gap:8px}
+.brand-face{width:46px;height:45px;align-self:center}
+.brand{align-items:center}
+.brand-doc{align-self:center}.brand-name{line-height:1.1}
+.pkg-face{width:56%;height:auto;border-bottom:3px solid var(--navy);margin-bottom:2px;display:block}
+.story-fig{float:right;width:240px;margin:0 0 16px 28px;text-align:center}
+.story-face{width:100%;height:auto;display:block;border-bottom:4px solid var(--navy)}
+.story-fig figcaption{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-top:8px}
+.teaser-face{float:right;width:130px;height:auto;margin:0 0 8px 20px;border-bottom:3px solid var(--navy)}
+@media (max-width:640px){.story-fig{float:none;width:200px;margin:0 auto 20px}.teaser-face{width:96px}}

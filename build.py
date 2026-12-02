@@ -39,11 +39,19 @@ def signup(source, heading="Get on the Doctor’s List"):
 </section>"""
 
 
+MASCOT_DEF = """<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="doc" overflow="visible"><g fill="none" stroke="#1F2A44" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M118 262c-26-10-40 14-32 40 6 20 22 30 38 26" fill="#F4EFE6"/><path d="M442 262c26-10 40 14 32 40-6 20-22 30-38 26" fill="#F4EFE6"/><path d="M124 430V250c0-96 68-150 156-150s156 54 156 150v180" fill="#F4EFE6"/><path d="M112 268c-22-70-6-150 52-194 20-16 44-10 52 6 22-40 78-56 118-34 22-14 56-6 66 18 52 26 74 110 50 204-8-40-22-74-48-96-26 14-58 20-92 16-44-4-84-16-118-40-34 24-62 66-80 120z" fill="#FBF7EF"/><path d="M216 80c-8 26 2 50 22 66M334 46c-14 24-10 54 8 76M400 64c-2 30 12 54 34 70M164 96c-6 30 0 56 16 78" stroke-width="5"/><path d="M176 262c22-18 50-18 70-4M314 258c20-14 48-14 70 4" stroke-width="9"/><path d="M190 300c10-12 34-12 44 0M326 300c10-12 34-12 44 0" stroke-width="7"/><circle cx="212" cy="304" r="7" fill="#1F2A44" stroke="none"/><circle cx="348" cy="304" r="7" fill="#1F2A44" stroke="none"/><path d="M166 318c8 6 16 8 24 8M394 318c-8 6-16 8-24 8" stroke-width="4"/><path d="M272 300c-6 30-16 50-10 62 6 8 30 8 36 0" stroke-width="6"/><path d="M280 372c-30-18-78-10-104 26 34 14 76 12 104-6 28 18 70 20 104 6-26-36-74-44-104-26z" fill="#FBF7EF"/><path d="M220 388c10 6 22 8 34 6M340 388c-10 6-22 8-34 6" stroke-width="4"/></g></symbol></svg>"""
+
+
+def face(cls, label=None):
+    a11y = f'role="img" aria-label="{label}"' if label else 'aria-hidden="true"'
+    return f'<svg class="{cls}" viewBox="70 20 420 410" {a11y}><use href="#doc"/></svg>'
+
+
 def box(f, small=False):
     badge = '<p class="pkg-badge">Made without nuts</p>' if f["nutfree"] else '<p class="pkg-small">8 individually wrapped</p>'
     cls = "pkg small" if small else "pkg"
     return f"""<div class="{cls}" role="img" aria-label="Doctor Biscotti {esc(f['rx'])} box: {esc(f['name'])}">
-<div class="pkg-in"><p class="pkg-rx">{f['rx']}</p><p class="pkg-doc">DOCTOR</p>
+<div class="pkg-in"><p class="pkg-rx">{f['rx']}</p>{face("pkg-face")}<p class="pkg-doc">DOCTOR</p>
 <p class="pkg-name" style="color:{f['color']}">Biscotti</p>
 <p class="pkg-band" style="background:{f['color']}">{esc(f['name'])}</p>{badge}</div></div>"""
 
@@ -97,8 +105,9 @@ def render(path, title, desc, body, crumbs=None, extra_ld=None, noindex=False, o
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+{MASCOT_DEF}
 <header class="top">
-<a class="brand" href="/" aria-label="Doctor Biscotti home"><span class="brand-doc">DOCTOR</span> <span class="brand-name">Biscotti</span><sup>™</sup></a>
+<a class="brand" href="/" aria-label="Doctor Biscotti home">{face("brand-face")}<span class="brand-doc">DOCTOR</span> <span class="brand-name">Biscotti</span><sup>™</sup></a>
 <nav aria-label="Main">{nav}<a class="cta" href="/#list">Join the list</a></nav>
 </header>
 <main id="main">
@@ -161,7 +170,7 @@ def main():
     # Home
     boxes = "".join(f'<a class="flavor" href="/biscotti/{f["slug"]}/">{box(f)}<h3>{esc(f["name"])}</h3><p>{esc(f["short"])}</p></a>' for f in FLAVORS)
     guides = "".join(f'<li><a href="/guides/{g["slug"]}/">{esc(g["h1"])}</a></li>' for g in GUIDES)
-    home = PAGES["home"]["body"].replace("{{SIGNUP_TOP}}", signup("home-top")).replace("{{BOXES}}", boxes) \
+    home = PAGES["home"]["body"].replace("{{SIGNUP_TOP}}", signup("home-top")).replace("{{BOXES}}", boxes).replace("{{FACE}}", face("teaser-face")) \
         .replace("{{GUIDES}}", guides).replace("{{SIGNUP_BOTTOM}}", signup("home-bottom", "Ready when the first batch is"))
     home += """<script>if(location.search.indexOf('signup=invalid')>-1){var f=document.querySelector('.signup');if(f){var p=document.createElement('p');p.setAttribute('role','alert');p.className='err';p.textContent='That email address did not look right. Please check it and try again.';f.insertBefore(p,f.firstChild);}}</script>"""
     write("/", render("/", PAGES["home"]["title"], PAGES["home"]["desc"], home))
@@ -195,7 +204,7 @@ def main():
         urls.append(p)
 
     # Story, privacy
-    write("/our-story/", render("/our-story/", PAGES["story"]["title"], PAGES["story"]["desc"], PAGES["story"]["body"] + signup("story"), [("/", "Home"), ("/our-story/", "Our Story")]))
+    write("/our-story/", render("/our-story/", PAGES["story"]["title"], PAGES["story"]["desc"], PAGES["story"]["body"].replace("{{FACE}}", face("story-face", "Line drawing of Dr. Phil McKinley, the original Doctor Biscotti")) + signup("story"), [("/", "Home"), ("/our-story/", "Our Story")]))
     urls.append("/our-story/")
     write("/privacy/", render("/privacy/", PAGES["privacy"]["title"], PAGES["privacy"]["desc"], PAGES["privacy"]["body"], [("/", "Home"), ("/privacy/", "Privacy")]))
     urls.append("/privacy/")
