@@ -125,6 +125,33 @@ def write(path, content):
         f.write(content)
 
 
+PITCH = {
+    "what-is-biscotti": "Doctor Biscotti is biscotti made the proper way: baked twice until it is crisp all the way through.",
+    "biscotti-vs-cantucci": "Doctor Biscotti takes the best of both: the crunch of Tuscan cantucci with a slightly more tender, American-style bite.",
+    "how-to-eat-biscotti": "Doctor Biscotti is made for dunking. It soaks up coffee and holds together in the cup.",
+    "how-long-does-biscotti-last": "Doctor Biscotti is made to last about 3 to 5 months unopened, far longer than homemade.",
+    "biscotti-without-nuts": "Two of our three flavors are made without nuts, so there is a Doctor Biscotti for people who skip them.",
+    "individually-wrapped-biscotti": "Every Doctor Biscotti is sealed in its own wrapper, so the last one in the box is as crisp as the first.",
+    "biscotti-and-coffee": "Doctor Biscotti was named in a coffee shop, and all three flavors are made to go with a cup.",
+    "biscotti-gift-ideas": "A box of Doctor Biscotti is an easy gift: 8 individually wrapped pieces that travel well and keep for months.",
+    "how-to-pronounce-biscotti": "However you say it, Doctor Biscotti is the same thing: a crisp, twice-baked cookie made to go with coffee.",
+    "why-are-biscotti-so-hard": "Doctor Biscotti is crisp, not tooth-breaking. A little olive oil in the dough gives it a clean snap that softens nicely in coffee.",
+    "chocolate-dipped-biscotti": "Two Doctor Biscotti flavors are dipped in dark chocolate on the base, so you get chocolate in every bite and clean fingers.",
+}
+
+WHY = """<section class="story-teaser" aria-labelledby="why-db">
+<h2 id="why-db">Why Doctor Biscotti</h2>
+<p>{pitch}</p>
+<ul>
+<li><strong>Twice-baked and crisp:</strong> made to dunk without falling apart.</li>
+<li><strong>Individually wrapped:</strong> 8 to a box, each piece sealed on its own.</li>
+<li><strong>Stays fresh for months:</strong> made to last about 3 to 5 months unopened.</li>
+<li><strong>Simple ingredients:</strong> organic flour, cane sugar and eggs, real vanilla and olive oil. No artificial flavors.</li>
+<li><strong>Three flavors:</strong> <a href="/biscotti/almond-dark-chocolate/">Almond &amp; Dark Chocolate</a>, <a href="/biscotti/vanilla-orange-dark-chocolate/">Vanilla Orange &amp; Dark Chocolate</a> and <a href="/biscotti/classic-vanilla/">Classic Vanilla</a>. Two are made without nuts.</li>
+<li><strong>A real story:</strong> <a href="/our-story/">named for my dad</a>, the original Doctor Biscotti.</li>
+</ul>
+</section>"""
+
 def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -191,6 +218,7 @@ def main():
         body = f"""<article class="guide"><p class="eyebrow">Biscotti guide</p><h1>{esc(g['h1'])}</h1>
 <p class="answer"><strong>Short answer:</strong> {g['answer']}</p>
 {g['body']}
+{WHY.format(pitch=PITCH[g['slug']])}
 <h2>More biscotti guides</h2><ul>{more}</ul>
 <p class="fine">Written by Doctor Biscotti. Last updated December 1, 2026.</p></article>""" + signup(g["slug"])
         art = {"@type": "Article", "headline": g["h1"], "description": g["desc"], "datePublished": TODAY, "dateModified": TODAY,
