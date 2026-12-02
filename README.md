@@ -30,3 +30,9 @@ Value: signed_up_utc and source page. Duplicates are skipped. Nothing is stored 
 - Structured data: Organization, WebSite, WebPage, BreadcrumbList, Product (flavors), FAQPage, Article (guides).
 - `sitemap.xml`, `robots.txt` open to search engines and AI crawlers, and `llms.txt` summarising the brand.
 - Share image and Open Graph tags for social previews.
+
+## Traffic report
+- The site worker (`static/_worker.js`) counts each page view with no cookies: one small record per view in the same KV namespace as the list (keys start `v:`; daily summaries start `s:`; list sign-ups are the keys with an `@`). No IP address is stored, only a short one-day hash. Counting is capped per day so a bot flood cannot use up the storage allowance the sign-up form needs.
+- `/api/traffic` returns the totals, only to this repo's GitHub workflow (GitHub identity token, audience `doctorbiscotti-traffic`; no stored secret).
+- `.github/workflows/traffic.yml` saves `data/traffic_live.json` to the `traffic-data` branch daily and on demand.
+- `tools/report_email.py traffic_live.json out_dir` builds the email, charts, PDF and manifest. A scheduled task emails it on the 1st and 15th.

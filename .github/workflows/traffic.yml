@@ -1,0 +1,47 @@
+name: Traffic snapshot
+
+# Reads doctorbiscotti.com visit and sign-up counts for Claude's twice-monthly report email.
+# Start:  gh api -X POST repos/CopernicusHedgeFund/doctorbiscotti/actions/workflows/traffic.yml/dispatches -f ref=main
+# Read (~1 min later): git fetch origin traffic-data && git show origin/traffic-data:data/traffic_live.json
+# The run proves itself to the site with a GitHub identity token; no secret is stored anywhere.
+# Also runs by itself once a day, which saves each finished day's totals for good.
+on:
+  schedule:
+    - cron: '41 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: traffic
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch
+        run: |
+          mkdir -p out/data
+          T=$(curl -sS -f -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=doctorbiscotti-traffic" | python3 -c "import json,sys;print(json.load(sys.stdin)['value'])")
+          echo "::add-mask::$T"
+          for n in 1 2 3; do
+            code=$(curl -sS -m 60 -A "doctorbiscotti-traffic-snapshot" --data-urlencode "t=$T" "https://doctorbiscotti.com/api/traffic" -o out/data/traffic_live.json -w "%{http_code}" || echo 000)
+            if [ "$code" = "200" ] && head -c 1 out/data/traffic_live.json | grep -q '{'; then break; fi
+            echo "attempt $n: $code"; head -c 300 out/data/traffic_live.json; echo
+            [ "$n" = 3 ] && exit 1
+            sleep 30
+          done
+          python3 -c "import json;d=json.load(open('out/data/traffic_live.json'));print('signups',d['signups_total']);[print(x['date'],x['views'],x['visitors'],x['people_views'],x['people_visitors'],x['signups']) for x in d['daily'][-7:]]"
+      - name: Save to traffic-data branch
+        run: |
+          cd out
+          git init -q -b traffic-data
+          git config user.name "doctorbiscotti-bot"
+          git config user.email "noreply@github.com"
+          git add data/traffic_live.json
+          git commit -qm "Traffic snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" traffic-data
