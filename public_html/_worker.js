@@ -1,8 +1,9 @@
-// Doctor's List sign-up handler (Cloudflare Pages Function).
-// Saves each sign-up in the KV namespace bound as DBLIST: key = email, value = {signed_up_utc, source}.
+// Doctor Biscotti site worker (Cloudflare Pages advanced mode).
+// Serves the static pages and handles the Doctor's List sign-up form at /subscribe.
+// Sign-ups are saved in the KV namespace bound as DBLIST: key = email, value = {signed_up_utc, source}.
 const back = (to) => new Response(null, { status: 303, headers: { Location: to } });
 
-export async function onRequestPost({ request, env }) {
+async function signup(request, env) {
   let form;
   try { form = await request.formData(); } catch { return back('/?signup=invalid#list'); }
 
@@ -24,5 +25,16 @@ export async function onRequestPost({ request, env }) {
   return back('/thanks/');
 }
 
-// Anything that isn't a form post goes back to the sign-up box.
-export const onRequest = () => back('/#list');
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.hostname === 'www.doctorbiscotti.com') {
+      url.hostname = 'doctorbiscotti.com';
+      return Response.redirect(url.toString(), 301);
+    }
+    if (url.pathname === '/subscribe' || url.pathname === '/subscribe/') {
+      return request.method === 'POST' ? signup(request, env) : back('/#list');
+    }
+    return env.ASSETS.fetch(request);
+  },
+};

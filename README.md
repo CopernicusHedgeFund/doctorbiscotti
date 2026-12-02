@@ -7,11 +7,11 @@ Static waitlist site for Doctor Biscotti. 14 indexable pages plus a sign-up hand
 - `pages.py`      all page copy. Edit text here.
 - `build.py`      rebuilds `public_html/` from `pages.py` and `static/`. Run `python3 build.py`.
 - `static/`       files copied as-is: CSS, images, `_headers`, favicon.
-- `functions/`    the sign-up handler.
+- `static/_worker.js` the sign-up handler.
 
 ## Hosting (Cloudflare Pages)
 - Build command: none. Output folder: `public_html`.
-- `functions/subscribe.js` handles the sign-up form at `/subscribe`.
+- `static/_worker.js` handles the sign-up form at `/subscribe`.
 - It needs a KV namespace bound to the Pages project under the name `DBLIST`.
 - To change the site: edit `pages.py`, run `python3 build.py`, commit and push.
 
