@@ -1,0 +1,84 @@
+:root{--navy:#1F2A44;--cream:#F4EFE6;--paper:#EAE2D3;--white:#FBF7EF;--red:#A23B2A;--green:#2F5D50;--ink:#3D4660;--serif:'DM Serif Display',Georgia,serif;--sans:'IBM Plex Sans',Arial,sans-serif;--mono:'IBM Plex Mono','Courier New',monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--navy);font-family:var(--sans);font-size:18px;line-height:1.6}
+a{color:var(--red);text-underline-offset:3px}
+a:hover{color:#7d2b1e}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:var(--white);padding:8px 12px;z-index:10}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:16px 24px;border-bottom:2px solid var(--navy);background:var(--cream)}
+.brand{text-decoration:none;color:var(--navy);white-space:nowrap}
+.brand-doc{font-family:var(--mono);font-weight:600;letter-spacing:.25em;font-size:14px}
+.brand-name{font-family:var(--serif);font-size:30px;color:var(--red)}
+.brand sup{font-size:11px}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.top nav a{color:var(--navy);text-decoration:none;font-weight:600;font-size:16px;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover,.top nav a[aria-current]{text-decoration:underline}
+.top nav a.cta,.btn,button{background:var(--navy);color:var(--white);padding:10px 18px;border:2px solid var(--navy);font:600 16px var(--sans);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px}
+.top nav a.cta:hover,.btn:hover,button:hover{background:var(--red);border-color:var(--red);color:var(--white);text-decoration:none}
+main{max-width:1080px;margin:0 auto;padding:24px 24px 64px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,56px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-top:48px}
+h3{font-size:22px}
+p,ul,ol{margin:0 0 16px}
+.eyebrow{font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.lede{font-size:21px;color:var(--ink);max-width:720px}
+.fine{font-size:14px;color:var(--ink)}
+.hero{padding:32px 0 8px}
+.crumbs{font-size:14px;margin-bottom:24px;color:var(--ink)}
+.crumbs a{color:var(--ink)}
+article{max-width:760px}
+article.product,article.center{max-width:none}
+article.center{text-align:center;padding:64px 0}
+article.center .lede{margin-left:auto;margin-right:auto}
+.answer{background:var(--white);border:2px solid var(--navy);padding:16px 20px;font-size:19px}
+.list{margin-top:48px;background:var(--navy);color:var(--white);padding:32px 28px}
+.hero .list{margin-top:28px}
+.list h2{margin-top:0;color:var(--white)}
+.list a{color:#F3C9B8}
+.list .fine{color:#D9D3C7;margin:12px 0 0}
+.signup label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.signup .row{display:flex;flex-wrap:wrap;gap:10px}
+.signup input[type=email]{flex:1 1 260px;min-height:48px;padding:10px 14px;font:18px var(--sans);border:2px solid var(--white);background:var(--white);color:var(--navy)}
+.signup button{background:var(--red);border-color:var(--red);min-height:48px}
+.signup button:hover{background:var(--white);border-color:var(--white);color:var(--navy)}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.flavors{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin:20px 0}
+.flavor{color:var(--navy);text-decoration:none;display:block}
+.flavor h2,.flavor h3{font-size:24px;margin:16px 0 6px}
+.flavor>p{color:var(--ink);font-size:16px}
+.flavor:hover h2,.flavor:hover h3{text-decoration:underline}
+.pkg{background:var(--white);border:3px solid var(--navy);padding:12px;box-shadow:10px 10px 0 rgba(31,42,68,.18);max-width:340px;aspect-ratio:3/4;display:flex}
+.pkg-in{flex:1;border:2px solid var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px;text-align:center}
+.pkg-in p{margin:0}
+.pkg-rx{font-family:var(--mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.pkg-doc{font-family:var(--mono);font-weight:600;font-size:16px;letter-spacing:.3em}
+.pkg-name{font-family:var(--serif);font-size:54px;line-height:1}
+.pkg-band{align-self:stretch;color:#FFFDF8;font-family:var(--mono);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px}
+.pkg-small{font-size:14px}
+.pkg-badge{border:2px solid var(--navy);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+.product-head{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:40px;align-items:center;margin-bottom:8px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.grid4>div{border-top:2px solid var(--navy);padding-top:14px}
+.grid4 p{font-size:16px;color:var(--ink)}
+.story-teaser{background:var(--paper);padding:28px;margin-top:48px}
+.story-teaser h2{margin-top:0}
+.facts{border-collapse:collapse;width:100%;font-size:16px;margin-bottom:16px;display:block;overflow-x:auto}
+.facts th,.facts td{text-align:left;padding:10px 12px;border-bottom:1px solid #C9BFAC;vertical-align:top}
+.facts thead th{border-bottom:2px solid var(--navy)}
+.guide-list,.guide-links{list-style:none;padding:0}
+.guide-list li{padding:14px 0;border-bottom:1px solid #C9BFAC}
+.guide-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 24px}
+.guide-links a,.guide-list a{display:inline-block;padding:6px 0}
+.qa h2{font-size:24px;margin-top:32px}
+.sig{font-family:var(--serif);font-size:22px;margin-top:28px}
+.foot{border-top:2px solid var(--navy);padding:32px 24px 40px;text-align:center}
+.foot-brand{font-family:var(--serif);font-size:26px;margin-bottom:4px}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin:12px 0}
+.foot nav a{color:var(--navy);padding:10px 0;font-size:16px}
+.foot .fine{max-width:680px;margin:12px auto 0}
+@media (max-width:640px){body{font-size:17px}main{padding:16px 16px 48px}.top{padding:12px 16px}.product-head{grid-template-columns:1fr;gap:24px}.list{padding:24px 18px}.pkg{max-width:280px}}
+
+.err{background:#FBE4DD;color:#7d2b1e;padding:10px 14px;font-weight:600;margin:0 0 12px}

@@ -1,0 +1,87 @@
+# Doctor Biscotti welcomes search engines and AI assistants.
+User-agent: *
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Applebot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: CCBot
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /subscribe
+Disallow: /thanks/
+
+Sitemap: https://doctorbiscotti.com/sitemap.xml
