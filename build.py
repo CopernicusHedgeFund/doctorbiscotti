@@ -197,10 +197,9 @@ def main():
 <table class="facts"><tbody>{facts}</tbody></table>
 <h2>The other two flavors</h2><ul>{others}</ul>
 </article>""" + signup(f["slug"])
-        prod = {"@type": "Product", "@id": BASE + p + "#product", "name": f"Doctor Biscotti {f['name']} Biscotti",
-                "description": f["desc"], "category": "Biscotti", "brand": {"@type": "Brand", "name": "Doctor Biscotti"},
-                "image": BASE + "/assets/share.png", "url": BASE + p}
-        write(p, render(p, f["title"], f["desc"], body, [("/", "Home"), ("/biscotti/", "Biscotti"), (p, f["name"])], [prod]))
+        # No Product markup until the biscotti are actually for sale: Google requires a price (offers) or reviews with it.
+        # When sales open, add it back with "offers" (price, priceCurrency, availability).
+        write(p, render(p, f["title"], f["desc"], body, [("/", "Home"), ("/biscotti/", "Biscotti"), (p, f["name"])]))
         urls.append(p)
 
     # Story, privacy
