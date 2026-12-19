@@ -206,11 +206,47 @@ GUIDES = [
 <li><strong>For a host:</strong> biscotti and a bottle of dessert wine. In Tuscany the traditional partner is vin santo.</li>
 <li><strong>For a teacher or neighbor:</strong> a box of biscotti and a mug.</li>
 <li><strong>For clients and staff:</strong> <a href="/guides/individually-wrapped-biscotti/">individually wrapped biscotti</a>, which can be shared around an office.</li>
-<li><strong>For the holidays:</strong> a mix of flavors, such as almond, chocolate and vanilla.</li></ul>
+<li><strong>For the holidays:</strong> a mix of flavors, such as almond, chocolate and vanilla. See our guide to <a href="/guides/christmas-biscotti-gifts/">Christmas biscotti gifts</a>.</li></ul>
 <h2>Check before you give</h2>
 <p>Ask about nut allergies first. Many biscotti contain almonds, and <a href="/guides/biscotti-without-nuts/">biscotti made without nuts</a> are often baked alongside ones that do.</p>
 <h2>Doctor Biscotti as a gift</h2>
 <p>Our <a href="/biscotti/">three flavors</a> come 8 to a box, each piece wrapped on its own. We plan to launch in spring 2027. Join the Doctor’s List below and we will email you when boxes are ready.</p>""",
+    },
+    {
+        "slug": "christmas-biscotti-gifts", "h1": "Christmas Biscotti Gifts",
+        "title": "Christmas Biscotti Gifts: Gift Boxes, Baskets and Holiday Flavors",
+        "desc": "Christmas biscotti gifts that ship well and keep: gift boxes, baskets, bags and sets, the classic holiday biscotti flavors, and when to order.",
+        "answer": "Biscotti are one of the easiest Christmas food gifts to give, because they are sturdy enough to ship, keep for weeks and go with coffee, tea or hot chocolate. A box or basket of two or three flavors, with something to drink alongside, covers most people on a holiday list.",
+        "body": """<h2>Why biscotti make a good Christmas gift</h2>
+<ul><li><strong>They survive the mail.</strong> Biscotti are baked twice, so they are dry and firm and arrive in one piece where soft cookies crumble.</li>
+<li><strong>They keep through the season.</strong> A gift opened on Christmas morning is still good in January. See <a href="/guides/how-long-does-biscotti-last/">how long biscotti last</a>.</li>
+<li><strong>They share easily.</strong> <a href="/guides/individually-wrapped-biscotti/">Individually wrapped biscotti</a> can go around an office, a classroom or a family table.</li>
+<li><strong>They suit the weather.</strong> Biscotti are made for dunking in something hot. See <a href="/guides/biscotti-and-coffee/">biscotti and coffee</a>.</li></ul>
+<h2>Biscotti gift box, basket, bag or set: which to choose</h2>
+<ul><li><strong>Biscotti gift box:</strong> the simplest option, and the easiest to ship. Best for mailing to family, clients and anyone far away.</li>
+<li><strong>Biscotti gift basket:</strong> biscotti plus a partner, such as coffee beans, tea, hot chocolate or a mug. Best for a host or a household.</li>
+<li><strong>Biscotti gift bag:</strong> a few wrapped pieces tied in a small bag. Best for teachers, neighbors, coworkers and stocking stuffers.</li>
+<li><strong>Biscotti gift set:</strong> two or three flavors together, so there is something for everyone in the house.</li></ul>
+<h2>Christmas biscotti flavors</h2>
+<p>The flavors people look for at the holidays are the ones that taste like the season:</p>
+<ul><li><strong>Chocolate and almond:</strong> the classic, and the safest choice for a mixed group.</li>
+<li><strong>Orange and dark chocolate:</strong> orange is a Christmas flavor in its own right.</li>
+<li><strong>Vanilla:</strong> plain and gentle, good for children and for dunking.</li>
+<li><strong>Cranberry and pistachio:</strong> red and green, a holiday favorite with home bakers.</li>
+<li><strong>Peppermint and chocolate, or gingerbread spice:</strong> seasonal flavors that appear for a few weeks each winter.</li></ul>
+<p>For more on dipped and drizzled styles, see <a href="/guides/chocolate-dipped-biscotti/">chocolate-dipped biscotti</a>.</p>
+<h2>Who to give biscotti to</h2>
+<ul><li><strong>Coffee and tea drinkers:</strong> the obvious match.</li>
+<li><strong>Hosts:</strong> something to put out after dinner, or to keep for the morning after.</li>
+<li><strong>Teachers, neighbors and mail carriers:</strong> a small gift that is not another mug.</li>
+<li><strong>Clients and staff:</strong> wrapped pieces can sit in a break room for everyone.</li>
+<li><strong>Family far away:</strong> one of the few baked gifts that ships well.</li></ul>
+<h2>When to order and ship</h2>
+<p>Order early in December if a gift has to travel. Carriers are slowest in the two weeks before Christmas, and biscotti lose nothing by arriving early because they keep. Check the best-by date on the box, and store them somewhere cool and dry until you give them.</p>
+<h2>Check for nut allergies first</h2>
+<p>Many biscotti contain almonds or pistachios. If you are not sure about the person you are buying for, choose <a href="/guides/biscotti-without-nuts/">biscotti made without nuts</a> and read the allergen statement on the label.</p>
+<h2>Doctor Biscotti for Christmas</h2>
+<p>Doctor Biscotti is not on sale yet. We plan to launch in spring 2027, in good time for next Christmas, with <a href="/biscotti/">three flavors</a>: almond and dark chocolate, vanilla orange and dark chocolate, and classic vanilla. Each box holds 8 pieces, every one wrapped on its own, in an apothecary-style box that looks like a gift before you wrap it. Join the Doctor’s List below and we will email you when gift boxes are ready. For gifts at other times of year, see our <a href="/guides/biscotti-gift-ideas/">biscotti gift ideas</a>.</p>""",
     },
     {
         "slug": "how-to-pronounce-biscotti", "h1": "How to Pronounce Biscotti",

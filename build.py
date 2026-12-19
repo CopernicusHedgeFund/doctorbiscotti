@@ -143,6 +143,7 @@ PITCH = {
     "individually-wrapped-biscotti": "Every Doctor Biscotti is sealed in its own wrapper, so the last one in the box is as crisp as the first.",
     "biscotti-and-coffee": "Doctor Biscotti was named in a coffee shop, and all three flavors are made to go with a cup.",
     "biscotti-gift-ideas": "A box of Doctor Biscotti is an easy gift: 8 individually wrapped pieces that travel well and keep for months.",
+    "christmas-biscotti-gifts": "Doctor Biscotti is built to be given: three flavors, each piece in its own wrapper, in a box that already looks like a present.",
     "how-to-pronounce-biscotti": "However you say it, Doctor Biscotti is the same thing: a crisp, twice-baked cookie made to go with coffee.",
     "why-are-biscotti-so-hard": "Doctor Biscotti is crisp, not tooth-breaking. A little olive oil in the dough gives it a clean snap that softens nicely in coffee.",
     "chocolate-dipped-biscotti": "Two Doctor Biscotti flavors are dipped in dark chocolate on the base, so you get chocolate in every bite and clean fingers.",
